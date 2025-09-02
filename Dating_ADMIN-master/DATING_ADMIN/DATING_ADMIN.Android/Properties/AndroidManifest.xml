@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="1" android:versionName="1.5.2" package="com.mmcco.datingadmin" android:installLocation="auto">
+	<uses-sdk android:minSdkVersion="27" android:targetSdkVersion="32" />
+	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+	<uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+	<uses-permission android:name="android.permission.INTERNET" />
+	<application android:label="DATING ADMIN" android:theme="@style/MainTheme"></application>
+</manifest>
+

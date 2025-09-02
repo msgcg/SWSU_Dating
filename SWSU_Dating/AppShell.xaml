@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Shell xmlns="http://xamarin.com/schemas/2014/forms" 
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:DATING_Dating.Views"
+       Title="DATING_Dating"
+       x:Class="DATING_Dating.AppShell"
+       
+       Shell.NavBarIsVisible="False">
+
+    <!--
+        The overall app visual hierarchy is defined here, along with navigation.
+    
+        https://docs.microsoft.com/xamarin/xamarin-forms/app-fundamentals/shell/
+    -->
+
+    <Shell.Resources>
+        <ResourceDictionary>
+            <Color x:Key="Primary">#FFFF</Color>
+            <!-- Определение серого цвета как основного -->
+            <Style x:Key="BaseStyle" TargetType="Element">
+                <Setter Property="Shell.BackgroundColor" Value="White" />
+                <!-- Светло-серый фон -->
+                <Setter Property="Shell.ForegroundColor" Value="Black" />
+                <Setter Property="Shell.TitleColor" Value="White" />
+                <Setter Property="Shell.DisabledColor" Value="#B4FFFFFF" />
+                <Setter Property="Shell.UnselectedColor" Value="#95FFFFFF" />
+                <Setter Property="Shell.TabBarBackgroundColor" Value="Black" />
+                <!-- Использование серого цвета для фона таббара -->
+                <Setter Property="Shell.TabBarForegroundColor" Value="White"/>
+                <Setter Property="Shell.TabBarUnselectedColor" Value="#95FFFFFF"/>
+                <Setter Property="Shell.TabBarTitleColor" Value="White"/>
+            </Style>
+            <Style TargetType="TabBar" BasedOn="{StaticResource BaseStyle}" />
+            <Style TargetType="FlyoutItem" BasedOn="{StaticResource BaseStyle}" />
+        </ResourceDictionary>
+    </Shell.Resources>
+ 
+    <TabBar>
+        <ShellContent Title="Знакомства" Icon="MatchPage.png" Route="Match" ContentTemplate="{DataTemplate local:Match}" />
+        
+        <ShellContent Title="Лайки" Icon="like.png" Route="Likes" ContentTemplate="{DataTemplate local:Likes}" />
+        <ShellContent Title="Мои Лайки" Icon="IWasLikedIcon.png" Route="IWasLike" ContentTemplate="{DataTemplate local:IWasLike}" />
+        <ShellContent Title="Чаты" Icon="tg_icon.png" Route="Chats" ContentTemplate="{DataTemplate local:Chats}" />
+        <ShellContent Title="Моя анкета" Icon="account_icon.png" Route="MyAnket" ContentTemplate="{DataTemplate local:MyAnket}" />
+    </TabBar>
+
+    <!--
+        If you would like to navigate to this content you can do so by calling
+        await Shell.Current.GoToAsync("//LoginPage");
+    -->
+
+
+
+</Shell>
+
+
+
